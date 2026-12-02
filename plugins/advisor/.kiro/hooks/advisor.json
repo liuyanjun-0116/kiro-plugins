@@ -1,0 +1,28 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "advisor-mark-pending",
+      "description": "Advisor: record that files changed since the last advisor consult.",
+      "trigger": "PostToolUse",
+      "matcher": "write",
+      "action": {
+        "type": "command",
+        "command": "node .kiro/hooks/scripts/advisor-hook.mjs mark-pending"
+      },
+      "timeout": 15,
+      "enabled": true
+    },
+    {
+      "name": "advisor-stop-nudge",
+      "description": "Advisor: when a turn ends with unreviewed edits, ask for the pre-completion consult once.",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "node .kiro/hooks/scripts/advisor-hook.mjs stop"
+      },
+      "timeout": 15,
+      "enabled": true
+    }
+  ]
+}

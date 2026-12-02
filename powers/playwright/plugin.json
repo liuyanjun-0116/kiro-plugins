@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "Navigate, click, fill forms, take snapshots and screenshots, and run end-to-end checks in a real browser through Microsoft's Playwright MCP server.",
+  "author": {
+    "name": "刘燕军",
+    "url": "https://github.com/liuyanjun-0116"
+  },
+  "homepage": "https://github.com/liuyanjun-0116/kiro-plugins/tree/main/powers/playwright",
+  "repository": "https://github.com/liuyanjun-0116/kiro-plugins",
+  "license": "MIT",
+  "keywords": ["playwright", "browser", "screenshot", "e2e", "testing", "automation", "mcp"]
+}

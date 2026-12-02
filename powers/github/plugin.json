@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "github",
+  "version": "1.0.0",
+  "description": "Manage GitHub repos, issues, pull requests, code search, and Actions through GitHub's official remote MCP server.",
+  "author": {
+    "name": "刘燕军",
+    "url": "https://github.com/liuyanjun-0116"
+  },
+  "homepage": "https://github.com/liuyanjun-0116/kiro-plugins/tree/main/powers/github",
+  "repository": "https://github.com/liuyanjun-0116/kiro-plugins",
+  "license": "MIT",
+  "keywords": ["github", "git", "repository", "pull request", "issue", "actions", "mcp"]
+}

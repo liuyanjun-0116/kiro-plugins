@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "feishu",
+  "version": "1.0.0",
+  "description": "Search, create, and update Feishu docs, and read Feishu messages and groups through Feishu's official hosted MCP server.",
+  "author": {
+    "name": "刘燕军",
+    "url": "https://github.com/liuyanjun-0116"
+  },
+  "homepage": "https://github.com/liuyanjun-0116/kiro-plugins/tree/main/powers/feishu",
+  "repository": "https://github.com/liuyanjun-0116/kiro-plugins",
+  "license": "MIT",
+  "keywords": ["feishu", "飞书", "docs", "文档", "im", "消息", "mcp"]
+}

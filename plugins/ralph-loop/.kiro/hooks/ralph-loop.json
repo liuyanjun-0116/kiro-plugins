@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "ralph-loop-stop",
+      "description": "Ralph Loop: when a turn ends and .kiro/ralph/scratchpad.md exists, feed the same prompt back until the completion promise or the iteration limit is reached.",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "node .kiro/hooks/scripts/ralph-loop-stop.mjs"
+      },
+      "timeout": 30,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Runtime state written by the plugins when used inside this repo
+.kiro/advisor/
+.kiro/ralph/
+.kiro/hooks/state/
+
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "continual-learning-stop",
+      "description": "Continual Learning: every 10 turns and at most every 2 hours, ask the agent to merge durable learnings into AGENTS.md.",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "node .kiro/hooks/scripts/continual-learning-stop.mjs"
+      },
+      "timeout": 15,
+      "enabled": true
+    }
+  ]
+}
